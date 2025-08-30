@@ -1,0 +1,477 @@
+@charset "ISO-8859-1";
+
+/* CFE3FC  EBF6FF*/
+:root {
+    --bs-primary: #0d6efd;
+    --bs-primary-rgb: 13, 110, 253;
+    --bs-bg-color: #F6FBFF;
+    --bs-title-color: #1e3a8a;
+	--font-size: 1rem;
+    --line-height: 1.5;
+}
+
+/* ===== Reset cơ bản ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: var(--font-size);
+    line-height: var(--line-height);
+    color: #333;
+    background-color: #f9f9f9;
+    overflow-x: hidden;
+    font-family: 'Roboto', sans-serif !important;
+}
+
+/* ===== Section ===== */
+section {
+    padding: 40px 100px 70px !important;
+    position: relative;
+    background-color: var(--bs-bg-color);
+}
+
+
+
+/* Tablet: width ≤ 992px */
+@media (max-width: 992px) {
+    section {
+        padding: 30px 60px 50px !important;
+    }
+}
+
+/* Mobile: width ≤ 768px */
+@media (max-width: 768px) {
+    section {
+        padding: 20px 30px 40px !important;
+    }
+}
+
+/* Extra small: width ≤ 480px */
+@media (max-width: 480px) {
+    section {
+        padding: 15px 20px 30px !important;
+    }
+}
+
+/*=====================*/
+
+span{
+	color: var(--bs-title-color);
+}
+
+/* ===== Buttons ===== */
+.btn-primary {
+    background-color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
+    font-size: var(--font-size);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7 !important;
+    border-color: #0a58ca !important;
+}
+
+.btn-outline-primary {
+    color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--bs-primary) !important;
+    color: #fff !important;
+}
+
+/* ===== Links ===== */
+a {
+    color: var(--bs-primary);
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+a:hover {
+    color: #0a58ca;
+    text-decoration: none;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background-color: #ffffff !important;    
+}
+
+.navbar .nav-link {
+    font-size: 1rem !important;
+}
+
+.navbar .nav-link:hover {
+    color: var(--bs-primary) !important;
+}
+
+/* ===== Typography chuẩn ===== */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-family);
+    margin-bottom: 0.5em;
+}
+
+p {
+    margin-bottom: 1em;
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar {
+    width: 0px;
+}
+
+/*.border-bottom{
+	    position: fixed;    cố định header 
+    top: 0;             ở trên cùng 
+    left: 0;
+    width: 100%;        chiếm toàn bộ chiều ngang 
+    z-index: 9999;      đảm bảo luôn ở trên các phần khác 
+}*/
+
+/*=================HOME=======================*/
+
+.section-title {
+  position: relative;
+  display: inline-block;
+  font-size: 1.8rem;      /* kích thước chữ */
+  font-weight: 700;       /* chữ đậm */
+  color: #222;            /* màu chữ chính */
+  padding-bottom: 10px;   /* khoảng cách dưới */
+  margin-bottom: 30px;    /* khoảng cách cách nội dung dưới */
+  text-transform: uppercase; /* viết hoa để mạnh mẽ hơn */
+  letter-spacing: 1px;    /* giãn chữ */
+}
+
+/*.section-title span {
+  position: relative;
+  z-index: 1;
+}*/
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;                      /* bắt đầu từ giữa */
+  bottom: 0;                      /* nằm dưới cùng */
+  transform: translateX(-50%);    /* dịch trái 50% để canh giữa */
+  width: 60px;                    /* độ dài gạch */
+  height: 3px;                    /* độ dày gạch */
+  background-color: var(--bs-primary);
+  border-radius: 2px;
+}
+
+.section-title.text-center::after {
+  left: 50%;
+  text-align: center;
+}
+
+
+/*=======Vaccine=======*/
+
+.vaccine .card{
+	border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.vaccine .card-body {
+    padding: 20px;
+    
+}
+
+.vaccine .slick-slider .slick-arrow:hover {
+	background-color: var(--bs-primary) !important;
+}
+
+.vaccine .img-container {
+  width: 100%;
+  height: 120px; /* chiều cao đồng nhất */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.vaccine .img-container img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain; /* hình không bị méo */
+}
+
+
+/* ===== Giới thiệu ===== */
+
+.introduce .card {
+    border: none;
+    /*box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    border-radius: 12px;*/
+    overflow: hidden;
+}
+
+.introduce .card-body {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.introduce .card-text {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.introduce .btn {
+    padding: 10px 25px;
+    font-size: 1rem;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.introduce .btn:hover {
+    background: #0d6efd;
+    color: #fff;
+}
+
+.introduce img {
+    object-fit: cover;
+    height: 100%;
+    border-radius: 0 12px 12px 0;
+}
+
+
+/* ===== Section Service ===== */
+.service {
+    background-color: var(--bs-bg-color);
+}
+
+
+/*.service h2 {
+    font-size: 2rem;      
+    font-weight: 700;
+    color: var(--bs-title-color);
+    margin-bottom: 2rem;
+}*/
+
+.service .card {
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect card */
+.service .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+
+.service .card-img-top {
+    height: 130px;
+    width: 130px;
+    /*object-fit: cover;*/
+    margin: 1rem auto 1rem auto; 
+}
+
+.service .card-body {
+    padding: 0 1rem 2rem;
+}
+
+.service .card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: var(--bs-title-color); 
+    text-align: center; 
+    
+}
+
+.service .card-text {
+    font-size: 0.92rem;
+    color: #555;
+    line-height: 1.5;
+    text-align: center;   
+}
+
+/* Responsive spacing giữa các cột */
+@media (max-width: 768px) {
+    .service .row > .col {
+        margin-bottom: 1.5rem;
+    }
+}
+
+
+/* ===== Section Tin tức ===== */
+
+.news-section .news-slider .swiper-slide .card {
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-section .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+
+.news-section .card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+.news-section .card-body {
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1; /* Chiếm không gian còn lại */
+}
+
+.news-section .card-title a {
+    text-decoration: none;
+    color: #0d6efd;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.5rem;
+    height: 35px;
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+.news-section .card-text {
+    text-align: justify;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: #555;
+    flex-grow: 1;
+    height: 70px;
+}
+
+.news-section .btn {
+    padding: 0.5rem 1rem;
+    transition: background-color 0.3s ease;
+    border-radius: 0.5rem;
+    align-self: flex-start; /* giữ nút ở cuối card */
+}
+
+/* Swiper custom */
+.news-slider .swiper-slide {
+    padding: 20px 0px;
+}
+
+.news-slider .swiper-button-prev,
+.news-slider .swiper-button-next {
+    color: #0d6efd;
+    top: 40%;
+}
+
+/*============Section QA===============*/
+/*QA  */
+
+.section-QA{
+    background-color: var(--bs-bg-color);
+}
+
+.section-QA hr {
+    border-top: 1px solid #e0e0e0;
+    margin: 20px 0;
+    margin-right: 30px;
+}
+
+.section-QA .question {
+    font-size: var(--font-size); /* 16px */
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.section-QA .ques{
+    cursor: pointer;
+}
+
+.section-QA .answer {
+    display: none;
+    font-size: 0.95rem;
+    color: #545454;
+    padding-top: 15px;
+}
+
+.section-QA .answer.show {
+    display: block;
+}
+
+.section-QA .arrow {
+    display: inline-block;
+    width: 15px;
+    transition: transform 0.3s;
+}
+
+.section-QA .active.arrow {
+    transform: rotate(90deg);
+}
+
+.section-QA .anyquestion{
+    font-size: 30pt;
+    text-align: center;
+    font-weight: 500;
+    padding: 20px;
+}
+
+.section-QA .container .row {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.section-QA .container .row .text{
+    font-size: 13pt;
+    text-align: justify;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
